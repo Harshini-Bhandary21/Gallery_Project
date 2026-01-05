@@ -12,7 +12,8 @@ function App() {
   } 
   
   useEffect(()=>{
-    response()
+    response();
+    window.scrollTo({ top: 0, behavior: "smooth" });
   },[idx])
   return (
     <div className='h-full '>
